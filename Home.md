@@ -72,6 +72,8 @@ Special case: if application can listen to external events (like SMS receive/par
 `biocoded://message/[domain]/[biocoded-id]` - send new message to that user
 
   - e.g. [biocoded://message/onyx.biocoded.com/test45](biocoded://message/onyx.biocoded.com/test45)
+
+[biocoded://login/onyx.biocoded.com/test44](biocoded://login/onyx.biocoded.com/test44)
   
   
   
